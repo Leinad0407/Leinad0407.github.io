@@ -140,7 +140,7 @@
             </div>      
         </div>
         <div class="footer">
-            <a href="./mercadoLibreProject.md">
+            <a href="">
             <button>Ir al proyecto</button>
             </a>
         </div>
